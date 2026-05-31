@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>贪吃蛇小游戏</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>🐍 贪吃蛇游戏</h1>
+        
+        <div class="game-info">
+            <div class="score-panel">
+                <span>分数: <strong id="score">0</strong></span>
+                <span>最高分: <strong id="highScore">0</strong></span>
+            </div>
+            <div class="status-panel">
+                <span id="gameStatus" class="status">按 开始游戏 或 空格键 开始</span>
+            </div>
+        </div>
+
+        <div class="canvas-wrapper">
+            <canvas id="gameCanvas"></canvas>
+        </div>
+
+        <div class="controls">
+            <button id="startBtn" class="btn btn-start">开始游戏</button>
+            <button id="pauseBtn" class="btn btn-pause" disabled>暂停</button>
+            <button id="restartBtn" class="btn btn-restart">重新开始</button>
+        </div>
+
+        <div class="instructions">
+            <h3>游戏说明</h3>
+            <p>🎮 <strong>方向键</strong> 或 <strong>WASD</strong> 控制蛇的移动方向</p>
+            <p>⏯️ <strong>空格键</strong> 暂停/继续游戏</p>
+            <p>🍎 吃食物增加分数，撞墙或撞到自己游戏结束</p>
+        </div>
+    </div>
+
+    <script src="soundManager.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
